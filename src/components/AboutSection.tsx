@@ -18,11 +18,7 @@ export default function AboutSection() {
               <div className="w-80 h-80 mx-auto rounded-2xl bg-gradient-to-br from-blue-500 to-purple-600 p-2">
                 <div className="w-full h-full rounded-xl overflow-hidden">
                   <Image
-<<<<<<< HEAD
                     src="/Foto Irfan Background Merah.jpeg"
-=======
-                    src="/Foto chimory irfan.jpg"
->>>>>>> c07f19d6cd59981c74ae9cd224ca177ca58bf4c1
                     alt="Muhamad Irfan"
                     width={320}
                     height={320}
@@ -39,12 +35,7 @@ export default function AboutSection() {
           {/* Right Column - Content */}
           <div className="space-y-6">
             <h3 className="text-2xl md:text-3xl font-bold text-gray-900 dark:text-white">
-<<<<<<< HEAD
               Saya merupakan lulusan S1 Sistem Informasi yang memiliki minat dalam analisis data, it support, administrasi, relationship management dan pemanfaatan teknologi untuk mendukung kebutuhan bisnis.
-=======
-              Saya adalah seorang data analyst yang berfokus mengubah data
-              kompleks menjadi insight yang dapat ditindaklanjuti
->>>>>>> c07f19d6cd59981c74ae9cd224ca177ca58bf4c1
             </h3>
 
             <p className="text-gray-600 dark:text-gray-400 leading-relaxed">

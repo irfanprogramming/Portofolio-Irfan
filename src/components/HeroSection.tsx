@@ -8,11 +8,8 @@ export default function HeroSection() {
   const [currentIndex, setCurrentIndex] = useState(0);
 
   useEffect(() => {
-<<<<<<< HEAD
-    const texts = ['Business Analyst', 'IT Support', 'Data Analyst', 'Project Management'];
-=======
-    const texts = ['Data Analyst', 'Business Analyst', 'Project Management'];
->>>>>>> c07f19d6cd59981c74ae9cd224ca177ca58bf4c1
+    // Simulate typing effect
+    const texts = ['Business Analyst', 'Data Analyst', 'IT Support', 'Relationship Management', ];
 
     const typeEffect = () => {
       const currentFullText = texts[currentIndex];
@@ -70,13 +67,7 @@ export default function HeroSection() {
           </div>
 
           <p className="text-lg text-gray-600 dark:text-gray-400 max-w-2xl mx-auto mb-8">
-<<<<<<< HEAD
-            Menganalisis kebutuhan bisnis menjadi insight strategis dan mengelola proyek
-=======
-            Mengubah data menjadi insight strategis yang mendorong keputusan
-            bisnis lebih cerdas, berkelanjutan, dan mengelola proyek
->>>>>>> c07f19d6cd59981c74ae9cd224ca177ca58bf4c1
-            end-to-end
+            Mengubah data menjadi insight strategis dan mengelola proyek end-to-end
           </p>
         </div>
 
